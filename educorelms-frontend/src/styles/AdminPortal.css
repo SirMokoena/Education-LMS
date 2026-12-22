@@ -1,0 +1,223 @@
+/* ==========================
+   GLOBAL STYLES
+========================== */
+body {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  min-height: 100vh;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #003366, #0056b3);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .navbar-brand {
+  font-size: 1.25rem;
+  color: #fff !important;
+  letter-spacing: 0.5px;
+}
+
+.navbar-logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+.sidebar {
+  width: 250px;
+  background-color: #ffffff;
+  border-right: 1px solid #dee2e6;
+  min-height: calc(100vh - 60px);
+  position: sticky;
+  top: 0;
+}
+
+.sidebar h6 {
+  color: #003366;
+  margin-bottom: 1rem;
+}
+
+.sidebar .nav-link {
+  color: #555;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  background-color: #0056b3;
+  color: #fff;
+}
+
+/* ==========================
+   MAIN CONTENT AREA
+========================== */
+main {
+  background-color: #f5f7fa;
+}
+
+main h3 {
+  color: #003366;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  border-bottom: 3px solid #0056b3;
+  padding-bottom: 8px;
+}
+
+/* ==========================
+   SECTION HEADERS
+========================== */
+section > .card > .card-header {
+  background: linear-gradient(90deg, #004080, #0073e6);
+  color: #fff;
+  font-weight: 600;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  letter-spacing: 0.3px;
+}
+
+section > .card > .card-header input.form-control {
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+}
+
+section > .card > .card-header input.form-control::placeholder {
+  color: black;
+}
+
+/* ==========================
+   CARDS
+========================== */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: #fff;
+}
+
+/* ==========================
+   TABLE STYLING
+========================== */
+.table {
+  margin-bottom: 0;
+}
+
+.table thead {
+  background: #0056b3;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.table-striped tbody tr:hover {
+  background-color: #f1f4f8;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.table th {
+  font-weight: 600;
+  color:darkblue;
+}
+
+/* ==========================
+   BUTTONS & INPUTS
+========================== */
+.btn-primary {
+  background-color: #0056b3;
+  border-color: #0056b3;
+  border-radius: 8px;
+}
+
+.btn-primary:hover {
+  background-color: #004494;
+  border-color: #004494;
+}
+
+.btn-secondary {
+  border-radius: 8px;
+}
+
+input.form-control,
+select.form-select,
+textarea.form-control {
+  border-radius: 8px;
+  border-color: #ccd4e0;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #0056b3;
+  box-shadow: 0 0 0 0.15rem rgba(0, 86, 179, 0.25);
+}
+
+/* ==========================
+   MODALS
+========================== */
+.modal-content {
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+  border-bottom: none;
+  background: linear-gradient(90deg, #004080, #0073e6);
+  color: #fff;
+}
+
+.modal-title {
+  font-weight: 600;
+}
+
+/* ==========================
+   UTILITIES
+========================== */
+.text-muted {
+  color: #6c757d !important;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+.card-header span.fw-bold {
+  font-size: 1.1rem;
+}
+
+/* ==========================
+   RESPONSIVENESS
+========================== */
+@media (max-width: 992px) {
+  .d-flex > aside {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar .navbar-brand {
+    font-size: 1rem;
+  }
+
+  input.form-control.w-25 {
+    width: 100% !important;
+  }
+
+  .card-header .form-control {
+    width: 100% !important;
+    margin-top: 10px;
+  }
+}

@@ -1,0 +1,630 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* ===================================
+   NAVBAR
+   =================================== */
+.navbar {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(90deg, #1e3c72 0%, #2a5298 100%) !important;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.navbar a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ffd700 !important;
+}
+
+.navbar span {
+  font-weight: 500;
+}
+
+/* ===================================
+   SIDEBAR
+   =================================== */
+.sidebar {
+  min-width: 250px;
+  height: calc(100vh - 76px);
+  background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 76px;
+  overflow-y: auto;
+}
+
+.sidebar h6 {
+  color: #495057;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #dee2e6;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.sidebar .nav-link {
+  color: #495057;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #667eea;
+  color: #fff;
+  transform: translateX(5px);
+  box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+}
+
+.sidebar .nav-link i {
+  margin-right: 10px;
+  font-size: 1.1rem;
+}
+
+/* ===================================
+   MAIN CONTENT
+   =================================== */
+main {
+  background-color: #fff;
+  min-height: calc(100vh - 76px);
+  border-radius: 15px 0 0 0;
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+}
+
+main h3 {
+  color: #2a5298;
+  font-weight: 700;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+/* ===================================
+   CARDS
+   =================================== */
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-header {
+  font-weight: 600;
+  padding: 15px 20px;
+  border: none;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+.card-header span {
+  font-size: 1.1rem;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+/* Card Header Flex Layout */
+.card-header.d-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ===================================
+   TABLES
+   =================================== */
+.table {
+  margin-bottom: 0;
+}
+
+.table thead {
+  background-color: #f8f9fa;
+}
+
+.table thead th {
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+  padding: 12px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+  transition: all 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f3f5;
+  transform: scale(1.01);
+}
+
+.table tbody td {
+  vertical-align: middle;
+  padding: 12px;
+  font-size: 0.95rem;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(102, 126, 234, 0.05);
+}
+
+/* ===================================
+   BUTTONS
+   =================================== */
+.btn {
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 10px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background: linear-gradient(90deg, #00b894 0%, #55efc4 100%);
+  box-shadow: 0 4px 10px rgba(0, 184, 148, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(90deg, #55efc4 0%, #00b894 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 184, 148, 0.4);
+}
+
+.btn-warning {
+  background: linear-gradient(90deg, #ffeaa7 0%, #fdcb6e 100%);
+  box-shadow: 0 4px 10px rgba(253, 203, 110, 0.3);
+  color: #333;
+}
+
+.btn-warning:hover {
+  background: linear-gradient(90deg, #fdcb6e 0%, #ffeaa7 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(253, 203, 110, 0.4);
+}
+
+.btn-info {
+  background: linear-gradient(90deg, #74b9ff 0%, #0984e3 100%);
+  box-shadow: 0 4px 10px rgba(9, 132, 227, 0.3);
+  color: #fff;
+}
+
+.btn-info:hover {
+  background: linear-gradient(90deg, #0984e3 0%, #74b9ff 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(9, 132, 227, 0.4);
+}
+
+.btn-outline-primary {
+  border: 2px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  border-color: #667eea;
+  transform: translateY(-2px);
+}
+
+.btn-sm {
+  padding: 5px 15px;
+  font-size: 0.875rem;
+}
+
+.btn i {
+  margin-right: 5px;
+}
+
+/* ===================================
+   FORM ELEMENTS
+   =================================== */
+.form-label {
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.form-control,
+.form-select {
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.form-select-sm {
+  padding: 6px 12px;
+  font-size: 0.875rem;
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* ===================================
+   STATUS BADGES
+   =================================== */
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+
+.badge-not-started {
+  background: linear-gradient(90deg, #dfe6e9 0%, #b2bec3 100%);
+  color: #2d3436;
+}
+
+.badge-in-progress {
+  background: linear-gradient(90deg, #ffeaa7 0%, #fdcb6e 100%);
+  color: #2d3436;
+}
+
+.badge-complete {
+  background: linear-gradient(90deg, #00b894 0%, #55efc4 100%);
+  color: #fff;
+}
+
+/* Alternative status text styles */
+.text-not-started {
+  color: #6c757d;
+  font-weight: 600;
+}
+
+.text-in-progress {
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.text-complete {
+  color: #00b894;
+  font-weight: 600;
+}
+
+/* ===================================
+   MODAL
+   =================================== */
+.modal-content {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  border-radius: 15px 15px 0 0;
+  padding: 20px 25px;
+}
+
+.modal-title {
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+.modal-body {
+  padding: 25px;
+}
+
+.modal-footer {
+  border-top: 1px solid #dee2e6;
+  padding: 15px 25px;
+}
+
+.btn-close {
+  filter: brightness(0) invert(1);
+}
+
+/* ===================================
+   SCROLLBAR STYLING
+   =================================== */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 10px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: #764ba2;
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+@media (max-width: 992px) {
+  .sidebar {
+    min-width: 200px;
+  }
+  
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+
+  .card-header.d-flex {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .card-header .d-flex {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .form-select {
+    width: 100% !important;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .d-flex {
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: 0;
+  }
+  
+  main {
+    border-radius: 0;
+  }
+  
+  .navbar {
+    flex-wrap: wrap;
+  }
+  
+  .navbar > div {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .card-header span {
+    font-size: 1rem;
+  }
+
+  .table {
+    font-size: 0.85rem;
+  }
+
+  .table thead th,
+  .table tbody td {
+    padding: 8px;
+  }
+
+  .btn-sm {
+    padding: 4px 10px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  main h3 {
+    font-size: 1.5rem;
+  }
+
+  .table {
+    font-size: 0.8rem;
+  }
+
+  .badge {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+  }
+}
+
+/* ===================================
+   ANIMATIONS
+   =================================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* ===================================
+   UTILITY CLASSES
+   =================================== */
+.shadow-sm {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hover-lift {
+  transition: transform 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+}
+
+/* ===================================
+   LOADING STATE
+   =================================== */
+.text-muted {
+  color: #6c757d !important;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* ===================================
+   EMPTY STATE
+   =================================== */
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6c757d;
+}
+
+.empty-state i {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  opacity: 0.5;
+}
+
+.empty-state p {
+  font-size: 1.1rem;
+  margin-bottom: 0;
+}
+
+/* ===================================
+   TABLE ACTION BUTTONS
+   =================================== */
+.table td .btn {
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  margin: 0 2px;
+}
+
+/* ===================================
+   FOCUS STATES FOR ACCESSIBILITY
+   =================================== */
+button:focus,
+.btn:focus,
+.form-control:focus,
+.form-select:focus {
+  outline: none;
+}
+
+a:focus {
+  outline: 2px solid #ffd700;
+  outline-offset: 2px;
+}
+
+/* ===================================
+   CUSTOM FILTER SECTION
+   =================================== */
+.card-header .d-flex.align-items-center {
+  gap: 10px;
+}
+
+.card-header .form-select {
+  min-width: 150px;
+}
+
+/* ===================================
+   TASK TABLE ENHANCEMENTS
+   =================================== */
+#taskTable tr td:first-child {
+  font-weight: 500;
+}
+
+#taskTable tr:hover {
+  background-color: rgba(102, 126, 234, 0.08) !important;
+}
+
+/* ===================================
+   LOADING SPINNER
+   =================================== */
+.spinner-border {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-width: 0.2em;
+}
+
+.spinner-border-sm {
+  width: 1rem;
+  height: 1rem;
+  border-width: 0.15em;
+}
+
+/* ===================================
+   SMOOTH TRANSITIONS
+   =================================== */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

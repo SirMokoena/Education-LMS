@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\27636\\OneDrive - Nelson Mandela University\\EduCoreFullStack\\Educore LMS\\Educore LMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{360B0A40-F961-4240-A6A7-9C3D6E624DD9}|Educore LMS\\Educore LMS.csproj|c:\\users\\27636\\onedrive - nelson mandela university\\educorefullstack\\educore lms\\educore lms\\educore lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{360B0A40-F961-4240-A6A7-9C3D6E624DD9}|Educore LMS\\Educore LMS.csproj|solutionrelative:educore lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{360B0A40-F961-4240-A6A7-9C3D6E624DD9}|Educore LMS\\Educore LMS.csproj|c:\\users\\27636\\onedrive - nelson mandela university\\educorefullstack\\educore lms\\educore lms\\educore lms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{360B0A40-F961-4240-A6A7-9C3D6E624DD9}|Educore LMS\\Educore LMS.csproj|solutionrelative:educore lms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{360B0A40-F961-4240-A6A7-9C3D6E624DD9}|Educore LMS\\Educore LMS.csproj|c:\\users\\27636\\onedrive - nelson mandela university\\educorefullstack\\educore lms\\educore lms\\educore lms\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{360B0A40-F961-4240-A6A7-9C3D6E624DD9}|Educore LMS\\Educore LMS.csproj|solutionrelative:educore lms\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\27636\\OneDrive - Nelson Mandela University\\EduCoreFullStack\\Educore LMS\\Educore LMS\\Educore LMS\\Program.cs",
+              "RelativeDocumentMoniker": "Educore LMS\\Program.cs",
+              "ToolTip": "C:\\Users\\27636\\OneDrive - Nelson Mandela University\\EduCoreFullStack\\Educore LMS\\Educore LMS\\Educore LMS\\Program.cs",
+              "RelativeToolTip": "Educore LMS\\Program.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAALoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T14:37:40.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\27636\\OneDrive - Nelson Mandela University\\EduCoreFullStack\\Educore LMS\\Educore LMS\\Educore LMS\\appsettings.json",
+              "RelativeDocumentMoniker": "Educore LMS\\appsettings.json",
+              "ToolTip": "C:\\Users\\27636\\OneDrive - Nelson Mandela University\\EduCoreFullStack\\Educore LMS\\Educore LMS\\Educore LMS\\appsettings.json",
+              "RelativeToolTip": "Educore LMS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-20T14:37:17.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\27636\\OneDrive - Nelson Mandela University\\EduCoreFullStack\\Educore LMS\\Educore LMS\\Educore LMS\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Educore LMS\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\27636\\OneDrive - Nelson Mandela University\\EduCoreFullStack\\Educore LMS\\Educore LMS\\Educore LMS\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Educore LMS\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAIIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:24:58.481Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
